@@ -1,4 +1,4 @@
-{% set version = "0.6.0" %}
+{% set version = "0.7.0" %}
 
 package:
   name: paretobench
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/paretobench/paretobench-{{ version }}.tar.gz
-  sha256: 377d348c6273fd491635267f23a7a57e00f87a83256af3c926d24c8e7c7562e0
+  sha256: 60d087e6da02a34258b5677207d3b1c775a19c568ca9b98ead1a6c3e6c70c157
 
 build:
   noarch: python
