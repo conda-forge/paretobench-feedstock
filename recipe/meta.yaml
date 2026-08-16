@@ -1,12 +1,12 @@
-{% set version = "0.8.1" %}
+{% set version = "0.9.0" %}
 
 package:
   name: paretobench
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/paretobench/paretobench-{{ version }}.tar.gz
-  sha256: 4e817589b50ecd050dd5f43f09566e1ba46d31a449ebb5454df8f92c1b166d2e
+  url: https://files.pythonhosted.org/packages/source/p/paretobench/paretobench-{{ version }}.tar.gz
+  sha256: 12fa1d7243352f872feaa807e6e9b66efddc7778aefde7ebe204862428cf3127
 
 build:
   noarch: python
